@@ -59,4 +59,4 @@ Pause at a breakpoint on `uart2_write_string("RAW: ");` inside the `for (;;)` lo
 ```text
 raw    = 1056
 mv     = 850
-temp_c = 61
+temp_c = 67
