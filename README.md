@@ -44,7 +44,8 @@ No external potentiometer or sensor is needed for ADC testing.
 - `USART2_CR1` (`0x4000440C`): Enables transmitter (`TE`, Bit `3`) and peripheral (`UE`, Bit `13`).
 
 ## Temperature Conversion Formula
-Using the typical STM32F411 datasheet values ($V_{25} \approx 760\text{ mV}$, $\text{Avg\_Slope} \approx 2.5\text{ mV/°C}$):
+Using the typical STM32F411 datasheet values ($V_{25} \approx 760\text{ mV}$, `Avg_Slope` $\approx 2.5\text{ mV/°C}$):
+
 
 $$\text{Voltage (mV)} = \frac{\text{RAW} \times 3300}{4095}$$
 
